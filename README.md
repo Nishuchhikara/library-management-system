@@ -54,7 +54,7 @@ saves your data and exits.
 Next time you run the program, your previously added books and members
 will load automatically from the `data/` folder.
 
-## OOP Concepts Demonstrated (for your resume/interview talking points)
+## OOP Concepts Demonstrated 
 - **Encapsulation** — private fields in `Book`/`Member` with public getters/setters
 - **Abstraction** — `Member` is an abstract class with an abstract method
 - **Inheritance** — `Student` and `Faculty` extend `Member`
